@@ -136,7 +136,7 @@ module "aca" {
 
 ## Examples
 
-The repository contains 21 examples, including five public-preview examples
+The repository contains 22 examples, including six public-preview examples
 for Express and ACA Sandboxes.
 
 | Example | Complexity | Key Features |
@@ -162,6 +162,7 @@ for Express and ACA Sandboxes.
 | [`sandbox_code_interpreter`](examples/sandbox_code_interpreter/) | ⭐⭐⭐ | ACR-backed Python code interpreter through the experimental Sandbox workload companion |
 | [`sandbox_native_public`](examples/sandbox_native_public/) | ⭐⭐ | Native provider Sandbox created from the public Ubuntu disk image |
 | [`sandbox_native_private`](examples/sandbox_native_private/) | ⭐⭐⭐ | Native provider private disk import using a scoped ACR token |
+| [`sandbox_egress_policy`](examples/sandbox_egress_policy/) | ⭐⭐ | Sandbox egress host rules that allow Bing and Google and block Yahoo and AOL |
 
 ## Architecture
 

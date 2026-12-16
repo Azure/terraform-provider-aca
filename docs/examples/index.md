@@ -1,6 +1,6 @@
 ---
 title: Examples
-description: "21 examples covering beginner to advanced ACA patterns"
+description: "22 examples covering beginner to advanced ACA patterns"
 breadcrumbs:
   - title: Home
     url: /
@@ -12,7 +12,7 @@ prev_page:
 ---
 
 <p class="lead">
-The repository contains 21 self-contained examples
+The repository contains 22 self-contained examples
 with its own <code>main.tf</code>, <code>variables.tf</code>, <code>outputs.tf</code>, and <code>README.md</code>.
 </p>
 
@@ -137,5 +137,10 @@ terraform apply tfplan
     <div class="example-name">Native Sandbox: Private Image</div>
     <div class="example-complexity">⭐⭐⭐ Advanced · Preview</div>
     <div class="example-desc">ACR import, scoped registry token, private disk image, and Sandbox through the native provider.</div>
+  </a>
+  <a href="{{ '/examples/sandbox-egress-policy' | relative_url }}" class="example-card">
+    <div class="example-name">Sandbox Egress Policy</div>
+    <div class="example-complexity">⭐⭐ Intermediate · Preview</div>
+    <div class="example-desc">Egress host rules that allow Bing and Google and block Yahoo and AOL.</div>
   </a>
 </div>

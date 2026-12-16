@@ -56,6 +56,7 @@ Variable names match AzureRM 1:1, so migrating from raw `azurerm` to the module 
 | [sandbox_code_interpreter](sandbox_code_interpreter/) | ⭐⭐⭐ Advanced | Rich-preview group, ACR image, preserved Sandbox workload, MCP endpoint | RG, ACR, Sandbox Group, Role Assignments, data-plane Disk and Sandbox |
 | [sandbox_native_public](sandbox_native_public/) | ⭐⭐ Intermediate | Native provider, public Ubuntu image, lifecycle and egress policy | RG, Sandbox Group, Role Assignment, data-plane Sandbox |
 | [sandbox_native_private](sandbox_native_private/) | ⭐⭐⭐ Advanced | ACR import, scoped pull token, native disk image and Sandbox | RG, ACR, Scope Map, Token, Sandbox Group, Role Assignment, data-plane Disk and Sandbox |
+| [sandbox_egress_policy](sandbox_egress_policy/) | ⭐⭐ Intermediate | Native provider, egress host rules allowing Bing/Google and blocking Yahoo/AOL | RG, Sandbox Group, Role Assignment, data-plane Sandbox |
 
 ## Module Architecture
 
@@ -154,3 +155,4 @@ Terraform state is destroyed. Follow its README for explicit cleanup commands.
 - [Sandbox Code Interpreter](sandbox_code_interpreter/) — Experimental preserved data-plane workload
 - [Native Public Sandbox](sandbox_native_public/) — First-class provider Sandbox from the public Ubuntu image
 - [Native Private Sandbox](sandbox_native_private/) — First-class provider private disk image and Sandbox backed by ACR
+- [Sandbox Egress Policy](sandbox_egress_policy/) — Egress host rules that allow Bing and Google and block Yahoo and AOL
